@@ -425,7 +425,7 @@ html.js .rv.seen{opacity:1; transform:none}
     <button class="lang" id="langBtn" type="button" aria-label="Switch language">中文</button>
     <nav>
       <a href="#jobs">Live jobs</a>
-      <a href="#refs">References</a>
+      <a href="#reviews">Reviews</a>
       <a class="stay" href="#contact">Contact</a>
       <button class="theme" id="themeBtn" type="button" aria-label="Switch to light">&#9728;</button>
     </nav>
@@ -714,9 +714,9 @@ html.js .rv.seen{opacity:1; transform:none}
   </section>
   -->
 
-  <section id="refs" class="rv">
-    <p class="eyebrow">References</p>
-    <h2>Candidates&rsquo; feedback</h2>
+  <section id="reviews" class="rv">
+    <p class="eyebrow">Reviews</p>
+    <h2>Reviews from placements I&rsquo;ve made</h2>
     <div class="refs" id="refs-grid">
       <figure class="ref"><blockquote></blockquote><figcaption></figcaption></figure>
       <figure class="ref"><blockquote></blockquote><figcaption></figcaption></figure>
@@ -778,15 +778,15 @@ html.js .rv.seen{opacity:1; transform:none}
 
   /* rotating candidate references */
   var POOL=[
-    {q:"Helped throughout the whole process and was great to work with. Would use again.", who:"Haoji · Data Platform Lead · San Francisco"},
-    {q:"Very helpful, always gave me the information I needed and made the decision making as easy as possible.", who:"Kaiwen · Research Engineer · Zurich"},
-    {q:"Kept in contact for a while and always checked up until I was ready to start something new.", who:"Sachin · Research Scientist · San Francisco"},
-    {q:"Worked with me to get me the best compensation.", who:"Suhan · Research Scientist · Zurich"},
-    {q:"One of the best recruiters I have ever worked with. Very grateful for his work.", who:"Lei · Research Engineer · San Francisco"},
-    {q:"Helped me find my dream job.", who:"Chuyang · Research Engineer · San Francisco"},
-    {q:"Was very helpful, always made sure I had the info and worked with me to get me the best package.", who:"Michal · Research Scientist · Zurich"},
-    {q:"Would use again, great to work with.", who:"Aram · Research Scientist · Zurich"},
-    {q:"Very helpful and introduced me to some amazing companies which helped me find my next job. Thank you.", who:"Bin · Research Scientist · Los Angeles"}
+    {q:"Helped throughout the whole process and was great to work with. Would use again.", who:"Data Platform Lead · San Francisco"},
+    {q:"Very helpful, always gave me the information I needed and made the decision making as easy as possible.", who:"Research Engineer · Zurich"},
+    {q:"Kept in contact for a while and always checked up until I was ready to start something new.", who:"Research Scientist · San Francisco"},
+    {q:"Worked with me to get me the best compensation.", who:"Research Scientist · Zurich"},
+    {q:"One of the best recruiters I have ever worked with. Very grateful for his work.", who:"Research Engineer · San Francisco"},
+    {q:"Helped me find my dream job.", who:"Research Engineer · San Francisco"},
+    {q:"Was very helpful, always made sure I had the info and worked with me to get me the best package.", who:"Research Scientist · Zurich"},
+    {q:"Would use again, great to work with.", who:"Research Scientist · Zurich"},
+    {q:"Very helpful and introduced me to some amazing companies which helped me find my next job. Thank you.", who:"Research Scientist · Los Angeles"}
   ];
   var slots=[].slice.call(document.querySelectorAll('.ref'));
   if(slots.length){
@@ -795,7 +795,7 @@ html.js .rv.seen{opacity:1; transform:none}
       el.querySelector('blockquote').textContent='\u201C'+item.q+'\u201D';
       el.querySelector('figcaption').textContent=item.who;
     };
-    var ZH = [["全程都在帮忙，合作非常愉快。以后还会再找他。", "Haoji · 数据平台负责人 · 旧金山"], ["非常给力，总能提供我需要的信息，让决策变得尽可能轻松。", "Kaiwen · 研究工程师 · 苏黎世"], ["保持联系了很长一段时间，一直关注我的情况，直到我准备好开始新的机会。", "Sachin · 研究科学家 · 旧金山"], ["和我一起争取到了最好的薪酬。", "Suhan · 研究科学家 · 苏黎世"], ["是我合作过最好的招聘顾问之一。非常感谢他的付出。", "Lei · 研究工程师 · 旧金山"], ["帮我找到了梦想中的工作。", "Chuyang · 研究工程师 · 旧金山"], ["非常给力，总是确保我掌握所需的信息，并帮我争取到最好的待遇。", "Michal · 研究科学家 · 苏黎世"], ["合作很愉快，以后还会再找他。", "Aram · 研究科学家 · 苏黎世"], ["非常给力，介绍了几家很棒的公司，帮我找到了下一份工作。谢谢。", "Bin · 研究科学家 · 洛杉矶"]];
+    var ZH = [["全程都在帮忙，合作非常愉快。以后还会再找他。", "数据平台负责人 · 旧金山"], ["非常给力，总能提供我需要的信息，让决策变得尽可能轻松。", "研究工程师 · 苏黎世"], ["保持联系了很长一段时间，一直关注我的情况，直到我准备好开始新的机会。", "研究科学家 · 旧金山"], ["和我一起争取到了最好的薪酬。", "研究科学家 · 苏黎世"], ["是我合作过最好的招聘顾问之一。非常感谢他的付出。", "研究工程师 · 旧金山"], ["帮我找到了梦想中的工作。", "研究工程师 · 旧金山"], ["非常给力，总是确保我掌握所需的信息，并帮我争取到最好的待遇。", "研究科学家 · 苏黎世"], ["合作很愉快，以后还会再找他。", "研究科学家 · 苏黎世"], ["非常给力，介绍了几家很棒的公司，帮我找到了下一份工作。谢谢。", "研究科学家 · 洛杉矶"]];
     POOL.forEach(function(it,i){ if(ZH[i]){ it.qz = ZH[i][0]; it.wz = ZH[i][1]; } });
     var useZh = function(){ return window.__lang && window.__lang() === 'zh'; };
     var origFill = fill;
@@ -1481,9 +1481,9 @@ html.js .rv.seen{opacity:1; transform:none}
   (function(){
     var T = {
     "Live jobs": "在招职位",
-    "References": "候选人评价",
+    "Reviews": "评价",
     "Contact": "联系方式",
-    "Candidates’ feedback": "候选人评价",
+    "Reviews from placements I’ve made": "我成功推荐的候选人的评价",
     "Worth a conversation?": "聊一聊？",
     "show all": "显示全部",
     "show slider": "切回轮播",

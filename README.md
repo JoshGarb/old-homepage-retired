@@ -30,7 +30,7 @@ are not shown to visitors.
 - **The apply form does not submit anywhere.** Validation and the open/close behaviour are real; the submit handler only prints a notice. It needs wiring to an inbox or ATS, plus server-side validation, a file-size/type limit, and a privacy notice before it goes live.
 - **No photo on the current page**, just a grey `JG` box. Either use a real one or drop the slot; a placeholder is worse than neither.
 - **Type** is Fraunces + Public Sans + DM Mono. The character comes from the type, not from effects.
-- **Dark only, by choice.** No toggle, no light palette, no `prefers-color-scheme` branch, every colour is painted explicitly on `:root` so the page looks the same whatever the viewer’s OS is set to. One accent: a green that nods to the Growth mark. Amber only marks placeholder content.
+- **Dark only, by choice.** No toggle, no light palette, no `prefers-color-scheme` branch, every colour is painted explicitly on `:root` so the page looks the same whatever the viewer’s OS is set to. One accent: a soft green. Amber only marks placeholder content.
 - **The bonsai is a canvas voxel scene**, no libraries. The paving is Josh’s real WeChat QR, 37×37 modules, raised one block each. Scroll lifts the camera from isometric to top-down and swings the yaw square-on; the canopy fades so the code is readable.
 - **Scale, not geometry.** The scene renders 25% larger at rest, tree and platform together, instead of the tree being re-proportioned. Tree geometry is back to the approved version.
 - **The WeChat code lives only in the tree now.** The duplicate in Contact is gone; its embedded PNG moved onto the tree overlay, which had been reading its image from that element.
